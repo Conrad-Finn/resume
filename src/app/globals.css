@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* 背景层次 */
+  --color-bg-primary:    #ffffff;
+  --color-bg-secondary:  #f7f6f3;
+  --color-bg-tertiary:   #eeece9;
+
+  /* 文字层次 */
+  --color-text-primary:   #37352f;
+  --color-text-secondary: #787774;
+  --color-text-tertiary:  #a8a59f;
+
+  /* 边框 */
+  --color-border:         rgba(55, 53, 47, 0.09);
+  --color-border-strong:  rgba(55, 53, 47, 0.16);
+
+  /* 强调色 */
+  --color-accent-blue:    #2383e2;
+  --color-accent-blue-bg: #e8f0fd;
+
+  /* 状态色 */
+  --color-success:        #0f7b0f;
+  --color-success-bg:     #dff3df;
+  --color-warning:        #b35c00;
+  --color-warning-bg:     #fef3e2;
+  --color-danger:         #c4322a;
+  --color-danger-bg:      #fde8e7;
+
+  /* Tag 颜色（低饱和 Notion 风格） */
+  --color-tag-red:        #ffe2dd;
+  --color-tag-orange:     #fadf9f;
+  --color-tag-gray:       #e3e2e0;
+
+  /* 阴影 */
+  --shadow-sm: rgba(15, 15, 15, 0.05) 0px 0px 0px 1px,
+               rgba(15, 15, 15, 0.08) 0px 2px 4px;
+  --shadow-md: rgba(15, 15, 15, 0.05) 0px 0px 0px 1px,
+               rgba(15, 15, 15, 0.10) 0px 3px 6px,
+               rgba(15, 15, 15, 0.15) 0px 9px 24px;
+  --shadow-lg: rgba(15, 15, 15, 0.05) 0px 0px 0px 1px,
+               rgba(15, 15, 15, 0.15) 0px 5px 10px,
+               rgba(15, 15, 15, 0.25) 0px 15px 40px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
